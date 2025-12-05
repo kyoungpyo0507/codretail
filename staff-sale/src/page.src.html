@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Oakley Meta 임직원 특가</title>
+<meta name="claude:search" content="오클리 메타 스마트 글라스 임직원 특가 안내 페이지입니다. 입장코드를 넣으면 뱅가드와 하우스틴 두 제품의 판매가와 할인가가 나오고, 신청서 작성 버튼으로 구글 폼에 들어가 제품을 고릅니다. 흰 바탕에 검정 글자, 빨간 할인 표시의 미니멀한 제품 소개 랜딩 페이지 형태입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#0d0d0d;--mute:#666;--line:#e5e5e5;--card:#f4f4f4;--red:#d0021b;--dark:#0d0d0d}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:900;letter-spacing:-.02em}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1440px;margin:0 auto}
+.sr{position:absolute;left:-9999px}
+
+.notice{background:var(--dark);color:#ddd;font-size:14px;text-align:center;padding:8px 16px}
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+header .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+header img{height:84px;width:auto;margin-block:-10px}
+.steps{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap;font-size:14px}
+.steps span{padding:6px 12px;border-radius:999px;background:var(--card);color:var(--mute)}
+.steps span.on{background:var(--ink);color:#fff;font-weight:700}
+.steps span.done{background:var(--red);color:#fff}
+
+.hero{position:relative;background:#000;color:#fff;min-height:min(86vh,720px);display:grid;overflow:hidden}
+.bgs{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.bgs img{width:100%;height:100%;object-fit:cover}
+.bgs .a{object-position:74% 40%}.bgs .b{object-position:20% 40%}
+@media(max-width:700px){.bgs{grid-template-columns:1fr;grid-template-rows:1fr 1fr}}
+.over{position:relative;display:grid;place-items:center;padding:clamp(32px,6vw,72px) max(5vw,16px);background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55) 55%,rgba(0,0,0,.75))}
+.box{text-align:center;max-width:520px;display:flex;flex-direction:column;align-items:center}
+.wlogo{width:200px;height:auto;filter:invert(1);mix-blend-mode:screen;margin-bottom:6px}
+.kick{font-weight:700;color:#ff4d5e;font-size:15px}
+.hero h1{font-size:clamp(36px,5.5vw,58px);margin:8px 0 14px;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.hero p{margin:0 0 22px;color:#e6e6e6}
+.gate{display:flex;gap:8px;flex-wrap:wrap;width:100%;max-width:460px}
+.gate input{flex:1 1 200px;font-size:16px;padding:12px 16px;border-radius:0;border:2px solid #fff;background:rgba(255,255,255,.95);color:var(--ink);min-height:54px;letter-spacing:1px;text-transform:uppercase}
+.gate button{background:var(--red);color:#fff;border:0;padding:0 26px;min-height:54px;font-weight:700;font-size:17px;flex:1 0 auto}
+.gate button:hover{background:#a80016}
+.msg{min-height:24px;margin-top:10px;font-size:14px;color:#ffb3bc}
+.hint{font-size:13px;color:#ccc}
+.hint code{background:rgba(255,255,255,.15);padding:1px 6px;color:#fff}
+.ok{display:none;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+.in .ok{display:flex}.in .gate,.in .hint,.in .msg{display:none}
+.ok span{font-weight:700}
+.ok button{background:none;color:#fff;border:1px solid rgba(255,255,255,.6);padding:6px 14px;min-height:44px;font-size:14px}
+.cta{border:0;padding:0 26px;min-height:54px;font-weight:700;font-size:17px}
+
+.locked .after{display:none}
+
+.prods{background:var(--card)}
+.prods h2{font-size:clamp(28px,4vw,40px);margin-bottom:24px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,2vw,32px)}
+.p{background:#fff;display:flex;flex-direction:column}
+.p .ph{aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;position:relative}
+.p .ph img{width:100%;height:100%;object-fit:cover}
+.off{position:absolute;top:16px;left:16px;background:var(--red);color:#fff;font-weight:900;padding:4px 12px}
+.p .tx{padding:22px 24px 28px;border-top:1px solid var(--line)}
+.p .en{font-size:13px;color:var(--mute);font-weight:700;letter-spacing:.04em}
+.p h3{font-size:28px;margin:4px 0 6px}
+.clr{display:inline-flex;align-items:flex-start;gap:8px;font-size:14px;color:#333;margin-bottom:16px}
+.clr b{flex:none;white-space:nowrap;font-size:12px;background:var(--ink);color:#fff;padding:2px 8px;font-weight:700}
+.clr b.r{background:var(--red)}
+.clrs{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}.clrs .clr{margin:0}
+.trn{position:relative;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;border:1px solid #d6d6d6;background:#f4f4f4;border-radius:999px;padding:4px 12px 4px 8px;font:600 13px/1.2 inherit;color:#222;cursor:help}
+.trn i{width:14px;height:14px;border-radius:50%;border:1.5px solid #222;background:linear-gradient(90deg,#222 50%,transparent 50%);flex:none}
+.trn .tip{position:absolute;left:0;top:calc(100% + 8px);z-index:5;width:max-content;max-width:min(280px,78vw);background:#fff;color:#222;font-weight:400;font-size:14px;line-height:1.5;text-align:left;padding:12px 14px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.16);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s;pointer-events:none}
+.trn:hover .tip,.trn:focus-visible .tip,.trn.on .tip{opacity:1;visibility:visible;transform:none}
+.line{display:flex;align-items:baseline;gap:8px;font-size:14px;color:var(--mute)}
+.line s{color:#a5a5a5;text-decoration-thickness:1px}
+.sale{display:flex;align-items:baseline;gap:12px;margin-top:4px;line-height:1.1}
+.sale .pc{color:var(--red);font-weight:800;font-size:clamp(24px,2.6vw,30px);letter-spacing:-.02em}
+.sale strong{font-weight:800;font-size:clamp(28px,3vw,36px);letter-spacing:-.03em;color:var(--ink)}
+.sale strong small{font-size:.55em;font-weight:700;margin-left:2px;letter-spacing:0}
+.free{margin-top:8px;font-size:13px;font-weight:600;color:var(--ink);display:flex;align-items:center;gap:6px}
+.free::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--red)}
+.sale .lb{align-self:center;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--ink);padding:3px 7px;border-radius:3px}
+.sample{font-size:13px;color:var(--mute);margin-top:16px}
+.policy{margin-top:20px;background:#fff;border-left:4px solid var(--ink);padding:18px 20px}
+.policy h3{font-size:17px;margin:0 0 8px}
+.policy p{margin:0;color:#333;font-size:15px;line-height:1.65}
+.policy p+p{margin-top:6px;color:var(--mute);font-size:14px}
+
+/* 제품 사진 넘겨보기 */
+.gal{position:relative;background:#fff;container-type:inline-size}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 100%;margin:0;scroll-snap-align:start;aspect-ratio:2/1;position:relative}
+.track img{width:100%;height:100%;object-fit:contain}
+.fx .fx-on{position:absolute;inset:0;animation:fx 5s ease-in-out infinite}
+@keyframes fx{0%,30%{opacity:0}45%,80%{opacity:1}95%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.fx .fx-on{animation:none;opacity:0}}
+/* 마지막 구성품 사진: 넓은 화면은 왼쪽 설명 + 오른쪽 사진, 좁은 화면은 사진 아래 설명 */
+.inc h4{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:16px;font-weight:900}
+.inc h4 svg{width:20px;height:20px;flex:none}
+.inc ul{list-style:none;margin:0;padding:0;font-size:14px;line-height:1.45;color:#222}
+.inc li{margin:0 0 4px}
+.inc li small{display:block;font-size:12px;color:var(--mute)}
+.inc .no{margin:8px 0 0;font-size:12px;color:var(--mute)}
+.kit .inc{display:none}
+.inc-out{display:none;padding:14px 18px 16px;border-top:1px solid var(--line)}
+.end .inc-out{display:block}
+@container (min-width:500px){
+ .kit{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:center;padding:44px 0 12px 66px}
+ .kit .inc{display:block}
+ .end .inc-out{display:none}
+}
+.gal .off{z-index:1}
+.cnt{position:absolute;right:14px;top:16px;font-size:12px;background:rgba(0,0,0,.65);color:#fff;padding:2px 9px;border-radius:999px;z-index:1}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.92);font-size:22px;line-height:1;display:grid;place-items:center;z-index:1;padding:0}
+.nav:hover{background:#fff;border-color:#bbb}
+.prev{left:10px}.next{right:10px}
+@media(hover:none){.nav{display:none}}
+.thumbs{display:flex;gap:6px;padding:10px 12px;overflow-x:auto;border-top:1px solid var(--line);scrollbar-width:thin}
+.thumbs button{flex:0 0 68px;aspect-ratio:2/1;padding:0;border:2px solid transparent;background:#fff}
+.thumbs button[aria-current="true"]{border-color:var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:contain}
+.fb{display:none;width:100%;aspect-ratio:16/10;object-fit:cover}
+.noavif .track,.noavif .thumbs,.noavif .nav,.noavif .cnt,.noavif .inc-out{display:none}
+.noavif .fb{display:block}
+
+/* 제품 상세 */
+/* 휴대폰: 눈에 띄는 버튼 → 누르면 항목별로 한 줄씩 펼쳐짐 */
+.spec{margin-top:22px}
+.spec summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 16px;border:2px solid var(--ink);background:#fff;font-weight:900;font-size:17px}
+.spec summary::-webkit-details-marker{display:none}
+.spec summary .sub{display:block;font-size:13px;font-weight:500;color:var(--mute);margin-top:1px}
+.spec summary .ic{margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:20px;line-height:1;font-weight:400}
+.spec summary .ic::before{content:'+'}
+.spec[open] summary{background:var(--ink);color:#fff}
+.spec[open] summary .sub{color:#bbb}
+.spec[open] summary .ic{background:#fff;color:var(--ink)}
+.spec[open] summary .ic::before{content:'−'}
+.spec .body{border:2px solid var(--ink);border-top:0;padding:16px}
+.spec .lead{margin:0 0 14px;color:#222;font-size:16px;line-height:1.6}
+.spec dl{margin:0;font-size:16px}
+.spec dl div{padding:12px 0;border-top:1px solid var(--line)}
+.spec dt{color:var(--red);font-weight:900;font-size:13px;margin-bottom:2px}
+.spec dd{margin:0;color:#111;line-height:1.5}
+.spec .src{font-size:12px;color:var(--mute);margin:12px 0 0}
+/* PC: 항상 펼쳐 둔 사양표 */
+@media(min-width:768px){
+ .spec{margin-top:26px;border-top:2px solid var(--ink)}
+ .spec summary{cursor:default;pointer-events:none;border:0;padding:14px 0 4px;min-height:0;background:none!important;color:var(--ink)!important;font-size:17px}
+ .spec summary .sub,.spec summary .ic,.spec summary .see{display:none}
+ .spec .body{border:0;padding:6px 0 0}
+ .spec .lead{font-size:15px}
+ .spec dl{display:grid;grid-template-columns:auto 1fr;font-size:15px}
+ .spec dl div{display:contents}
+ .spec dt,.spec dd{padding:9px 0;border-top:1px solid var(--line)}
+ .spec dt{color:var(--mute);font-size:14px;font-weight:700;margin:0;padding-right:18px;white-space:nowrap}
+}
+
+.apply{background:var(--dark);color:#fff}
+.apply .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.apply h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:8px}
+.apply p{margin:0;color:#bbb}
+/* 신청 버튼: 빨간 큰 버튼 + 화살표 */
+.go{background:var(--red);color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;font-size:20px;font-weight:900;padding:0 36px;min-height:66px;border-radius:4px;box-shadow:0 6px 20px rgba(208,2,27,.35);transition:background .15s,transform .15s}
+.go:hover{background:#a80016;transform:translateY(-1px)}
+.go .arw{font-size:24px;line-height:1;transition:transform .15s}
+.go:hover .arw{transform:translateX(4px)}
+.ctabox{display:flex;flex-direction:column;align-items:center;gap:8px}
+.ctanote{font-size:13px;color:#ff8a96;font-weight:700}
+@media(max-width:700px){.apply .wrap>*{width:100%}.ctabox .go{width:100%}}
+/* 휴대폰: 화면 아래에 늘 보이는 신청 버튼 */
+.dock{display:none}
+@media(max-width:700px){
+ .dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:15;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
+ .dock .go{width:100%;min-height:56px;font-size:18px;box-shadow:none}
+ .dock.show{transform:none}
+ .locked .dock{display:none}
+ body.docked{padding-bottom:84px}
+ body.docked .toast{bottom:96px}
+}
+/* 신청 버튼 반짝임: 빛 번짐 + 빛줄기 + 화살표 살짝 */
+a.go{position:relative;overflow:hidden;animation:goPulse 1.6s ease-in-out infinite}
+a.go::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:goShine 2.4s ease-in-out infinite;pointer-events:none}
+a.go .arw{animation:goArw 1.6s ease-in-out infinite}
+@keyframes goPulse{0%,100%{box-shadow:0 6px 20px rgba(208,2,27,.35),0 0 0 0 rgba(255,59,79,.55)}50%{box-shadow:0 6px 26px rgba(208,2,27,.55),0 0 0 10px rgba(255,59,79,0)}}
+@keyframes goShine{0%,55%{left:-60%}100%{left:130%}}
+@keyframes goArw{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+.dock a.go{animation:goPulse 1.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.go,.go .arw,.dock{transition:none}a.go,a.go::after,a.go .arw{animation:none}}
+
+/* 배송지 주소 찾기 창 (카카오 우편번호) */
+.addr{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:16px}
+.addr[hidden]{display:none}
+.sheet{background:#fff;width:min(560px,100%);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;border-radius:6px;overflow:hidden}
+.sheet .hd{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px}
+.sheet h3{font-size:20px;margin:0}
+.sheet .x{background:none;border:0;font-size:28px;line-height:1;width:44px;height:44px;margin-right:-10px}
+.sheet .desc{margin:0 18px 12px;font-size:14px;color:var(--mute)}
+.pcode{height:440px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.pcode .err{padding:24px 18px;font-size:15px;color:#333}
+.picked{padding:16px 18px;border-top:1px solid var(--line)}
+.picked .zip{font-size:13px;color:var(--mute)}
+.picked .zip b{color:var(--red);font-size:15px}
+.picked .road{font-size:17px;font-weight:700;margin:4px 0 12px}
+.picked label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.picked input{width:100%;font-size:16px;padding:12px 14px;border:2px solid var(--ink);border-radius:0;min-height:50px}
+.picked .re{background:none;border:0;color:var(--mute);text-decoration:underline;font-size:14px;padding:10px 0 0;min-height:44px}
+.sheet .ft{display:flex;flex-direction:column;gap:6px;padding:14px 18px 18px;border-top:1px solid var(--line)}
+.sheet .ft .go{width:100%;min-height:58px;font-size:18px;box-shadow:none;border:0;cursor:pointer}
+.sheet .ft .go:disabled{background:#ccc;cursor:not-allowed;transform:none}
+.sheet .ft .skip{background:none;border:0;color:var(--mute);font-size:14px;min-height:40px;text-decoration:underline}
+@media(max-width:700px){
+ .addr{padding:0;place-items:end stretch}
+ .sheet{width:100%;max-height:100dvh;height:100dvh;border-radius:0}
+ .pcode{height:auto;flex:1;min-height:300px}
+}
+body.modal{overflow:hidden}
+
+.info .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:clamp(20px,3vw,40px)}
+.info h3{font-size:20px;margin-bottom:10px}
+.info ul,.info ol{margin:0;padding-left:20px;color:#333}
+.info li{margin:3px 0}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:20;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body class="locked">
+
+<div class="notice">임직원 전용 행사입니다 · 신청은 구글 폼으로 받습니다</div>
+
+<header>
+  <div class="wrap">
+    <img src="{{LOGO}}" alt="Oakley Meta">
+    <div class="steps" aria-label="진행 단계"><span id="s1" class="on">1 입장</span><span id="s2">2 코드 확인</span><span id="s3">3 폼 신청</span></div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="bgs"><img src="{{LIFE_VG}}" alt="" class="a"><img src="{{LIFE_HS}}" alt="" class="b"></div>
+  <div class="over">
+    <div class="box">
+      <img class="wlogo" src="{{LOGO}}" alt="Oakley Meta">
+      <div class="kick">STAFF ONLY</div>
+      <h1>OAKLEY META<br>임직원 특가</h1>
+      <p>임직원께만 드리는 특별 가격입니다. 받은 입장코드를 입력하면 제품과 할인가를 볼 수 있어요.</p>
+      <form class="gate" id="gate" autocomplete="off">
+        <label for="code" class="sr">입장코드</label>
+        <input id="code" name="code" placeholder="입장코드 입력" maxlength="20" aria-describedby="msg" lang="en" autocapitalize="characters" autocorrect="off" autocomplete="off" spellcheck="false">
+        <button type="submit">입장하기</button>
+      </form>
+      <div class="msg" id="msg" role="status"></div>
+      <div class="hint">테스트용 입장코드: <code>TEST2026</code></div>
+      <div class="ok"><span>입장코드 확인 완료</span><button type="button" id="lock">나가기</button></div>
+    </div>
+  </div>
+</section>
+
+<div class="after">
+  <section class="prods band" id="prods">
+    <div class="wrap">
+      <h2>특가 제품</h2>
+      <div class="two" id="two"></div>
+      <p class="sample">이번 특가는 소개된 색상만 판매합니다.</p>
+      <div class="policy"><h3>선착순 판매 안내</h3><p>임직원 특가 제품은 소량만 준비되어 신청 순서대로 판매합니다. 준비한 수량이 모두 소진되면 신청 기간 중이라도 조기 마감될 수 있어요.</p><p>신청이 몰려 준비 수량을 넘겨 접수된 경우에는 개별로 연락드리며, 이미 입금하신 금액은 전액 환불해 드립니다.</p></div>
+      <div class="policy"><h3>교환·환불 안내</h3><p>임직원 특가 제품은 특별 할인가로 준비되어 <strong>교환 및 환불이 불가</strong>합니다. 색상과 사양을 꼼꼼히 확인하신 뒤 신중하게 신청해 주세요.</p><p>다만 제품 불량이나 배송 중 파손이 있다면 수령 후 바로 담당자에게 알려 주세요. 확인 후 신속히 도와드리겠습니다.</p></div>
+    </div>
+  </section>
+
+  <section class="apply band">
+    <div class="wrap">
+      <div>
+        <h2>신청서에서 제품을 골라 주세요</h2>
+        <p>버튼을 누르면 구글 폼 신청서가 새 창으로 열립니다.</p>
+      </div>
+      <div class="ctabox">
+        <a class="cta go" id="cta" href="#prods" target="_blank" rel="noopener">신청서 작성하기<span class="arw" aria-hidden="true">→</span></a>
+        <span class="ctanote">소량 재고 · 선착순 마감</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="info band">
+    <div class="wrap">
+      <div><h3>신청 기간</h3><ul><li>00.00(월) ~ 00.00(금)</li><li>기간 확정 후 안내 예정</li></ul></div>
+      <div><h3>신청 전 확인하세요</h3><ul><li>소량 재고 · 선착순 판매</li><li>1인당 제품별 최대 1개</li><li><strong>무료 배송</strong> · 매장 수령 없이 택배로만 배송</li><li>입금 확인 후 주문 확정</li><li>교환·환불 불가, 신중하게 신청해 주세요</li></ul></div>
+      <div><h3>신청부터 수령까지</h3><ol><li>구글 폼으로 신청</li><li>안내된 계좌로 무통장 입금</li><li>입금 확인 후 확정</li><li>무료 택배 배송</li></ol></div>
+    </div>
+  </section>
+</div>
+
+<footer class="band"><div class="wrap">임직원 특가 안내 페이지 · 문의는 담당자에게 해 주세요</div></footer>
+
+<div class="dock" id="dock" aria-hidden="true"><a class="go" href="#prods" target="_blank" rel="noopener" tabindex="-1">신청서 작성하기<span class="arw" aria-hidden="true">→</span></a></div>
+
+<div class="addr" id="addr" hidden role="dialog" aria-modal="true" aria-labelledby="addrT">
+  <div class="sheet">
+    <div class="hd"><h3 id="addrT">배송지 주소 찾기</h3><button type="button" class="x" id="addrX" aria-label="닫기">×</button></div>
+    <p class="desc">택배 받으실 주소를 검색해 주세요. 고른 주소가 신청서에 자동으로 들어가요.</p>
+    <div class="pcode" id="pcode"></div>
+    <div class="picked" id="picked" hidden>
+      <div class="zip">우편번호 <b id="zip"></b></div>
+      <div class="road" id="road"></div>
+      <label for="detail">상세주소</label>
+      <input id="detail" placeholder="동·호수, 층 등" autocomplete="address-line2">
+      <button type="button" class="re" id="reSearch">주소 다시 검색</button>
+    </div>
+    <div class="ft">
+      <button type="button" class="go" id="openForm" disabled>주소 넣고 신청서 열기<span class="arw" aria-hidden="true">→</span></button>
+      <button type="button" class="skip" id="skip">주소 검색 없이 신청서 열기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* 구글 폼 링크를 여기에 넣으세요. 비어 있으면 버튼이 안내 메시지만 띄웁니다. */
+const FORM_URL='https://forms.gle/1fa1U8xBidpvvbJU6';
+/* 주소 미리 채우기: 폼 응답 주소(viewform)와 '주소 (우편번호 포함)' 질문 번호 */
+const FORM_VIEW='https://docs.google.com/forms/d/e/1FAIpQLSeE3Q8s8CXd7kGfJck8bMllvWGAyoTc84kqe_yBk_QarxnXuQ/viewform';
+const ADDR_ENTRY='entry.107991384';
+const POSTCODE_JS='https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js';
+const CODE='TEST2026';
+/* sale: 할인가가 정해지면 숫자로 넣으세요. null이면 000,000으로 표시됩니다. */
+const P=[
+ {en:'OAKLEY META VANGUARD',ko:'뱅가드 화이트',img:'{{VANGUARD}}',gal:{{GAL_VG}},o:900000,sale:360000,stock:12,
+  color:'화이트 프레임 · Prizm™ Black 렌즈',
+  lead:'달리기, 자전거, 스키처럼 움직임이 큰 운동을 위해 만든 고글형 AI 글라스입니다. 렌즈 가운데 카메라로 내 시선 그대로 촬영해요.',
+  box:[['안경','유니버설 핏 코 받침대 장착'],['충전 케이스'],['극세사 파우치'],['하이 브릿지·로우 브릿지 코 받침대'],['참조 가이드']],
+  spec:[['카메라','12MP 초광각(시야각 122°), 3K UHD 동영상'],['오디오','안경다리 오픈 이어 스피커, 강한 바람(최대 시속 30마일)에서도 또렷한 통화'],['방수·방진','IP67 (땀, 먼지, 궂은 날씨)'],['배터리','일반 사용 최대 9시간 (음악 연속 재생 6시간), 75분 완충, 충전 케이스로 36시간 추가'],['연동','Garmin 기기(별도 구매)·Strava 연동, Meta AI에게 운동 기록 질문'],['렌즈','Oakley Prizm™ 렌즈']]},
+ {en:'OAKLEY META VANGUARD',ko:'뱅가드 블랙 변색',img:'{{VANGUARD_EM}}',gal:[['fx',['{{FX_vanguard-ember-before}}','{{FX_vanguard-ember-after}}']],...{{GAL_VE}}],o:1020000,sale:408000,stock:12,trn:1,
+  color:'블랙 프레임 · Prizm™ Transitions® Ember 변색 렌즈',
+  lead:'뱅가드의 변색 렌즈 버전입니다. 빛의 양에 따라 렌즈 농도가 저절로 바뀌어(빛 투과 62% ↔ 14%) 새벽 러닝부터 한낮 라이딩까지 렌즈를 갈아 끼우지 않고 쓸 수 있어요.',
+  box:[['안경','유니버설 핏 코 받침대 장착'],['충전 케이스'],['극세사 파우치'],['하이 브릿지·로우 브릿지 코 받침대'],['참조 가이드']],
+  spec:[['렌즈','Prizm™ Transitions® Ember 변색 렌즈 (기본 색 Iridium Red), 빛에 따라 투과율 62% ↔ 14% 자동 조절'],['도수 렌즈','이용 불가'],['프레임','랩어라운드 · 블랙 · O Matter™'],['크기','프레임 전면 136mm · 렌즈 높이 59mm · 다리 120mm'],['무게','안경테 66g · 충전 케이스 258g'],['카메라','12MP 초광각(시야각 122°), 흔들림 보정, 사진 3024×4032'],['동영상','3K 30fps · 1080p 60fps / 30fps, 슬로 모션·하이퍼랩스 지원'],['오디오','오픈 이어 스피커 2개 (시속 30마일 바람 속에서도 청취, HSTN보다 6dB 큼), 마이크 5개'],['방수·방진','IP67 (땀, 먼지, 궂은 날씨)'],['배터리','일반 사용 최대 9시간 (음악 연속 재생 6시간), 75분 완충, 충전 케이스로 36시간 추가'],['저장공간','32GB (사진 1,000장 이상, 30초 영상 100개 이상)'],['연결','Wi-Fi 6 · Bluetooth 5.3 · iOS 15.2 / Android 10 이상'],['연동','Garmin 기기(별도 구매)·Strava 연동, Meta AI에게 운동 기록 질문'],['사용 대상','만 14세 이상']]},
+ {en:'OAKLEY META HSTN',ko:'하우스틴',img:'{{HSTN}}',gal:[['fx',['{{FX_hstn-before}}','{{FX_hstn-after}}']],...{{GAL_HS}}],o:840000,sale:420000,stock:12,trn:1,
+  color:'블랙 프레임 · Clear to Amethyst Transitions® 변색 렌즈',
+  lead:'일상과 운동 모두에 어울리는 라운드 디자인의 AI 글라스입니다. 실내에서는 투명한 안경, 햇빛 아래에서는 보라빛 선글라스로 바뀌는 변색 렌즈라 하루 종일 쓰기 좋아요. "Hey Meta"라고 말하거나 톡 두드리면 사진·영상이 찍혀요.',
+  box:[['안경'],['충전 케이스'],['클리닝 천'],['참조 가이드']],
+  spec:[['렌즈','클리어-애머시스트 Transitions® 변색 렌즈 (실내 투명 → 햇빛 아래 보라빛으로 어두워짐)'],['도수 렌즈','지원 (도수 범위는 스타일마다 달라 구매 전 확인 필요)'],['프레임','라운드 · 블랙 · 인젝션 몰딩'],['크기','프레임 전면 147mm · 렌즈 49×43mm · 브릿지 24mm · 다리 158mm'],['무게','프레임 53g · 충전 케이스 213g'],['카메라','12MP 울트라 와이드(시야각 100°), 사진 3024×4032'],['동영상','3K 30fps · 1080p 60fps / 30fps, 슬로우 모션·하이퍼랩스 지원'],['오디오','오픈 이어 스피커 2개(76.1dB), 마이크 5개'],['저장공간','32GB (사진 1,000장 이상, 30초 영상 100개 이상)'],['배터리','1회 충전 최대 8시간, 충전 케이스 포함 최대 48시간'],['연결','Wi-Fi 6 · Bluetooth 5.3 · iOS 15.2 / Android 10 이상'],['기능','Meta AI 음성 비서, 핸즈프리 통화·메시지, Garmin·Strava 연동'],['사용 대상','만 14세 이상']]}
+];
+document.addEventListener('click',e=>{const t=e.target.closest('.trn');document.querySelectorAll('.trn.on').forEach(b=>{if(b!==t)b.classList.remove('on')});if(t)t.classList.toggle('on')});
+const LBL={qt:'쿼터뷰',fr:'정면',cfr:'정면 클로즈업',lt:'측면',bk:'뒷면',al1:'다른 각도',al31:'햇빛 아래 변색된 렌즈',al5:'햇빛 아래 변색된 렌즈 정면',adv:'구성품',fx:'변색 전후 비교'};
+const won=n=>n.toLocaleString('ko-KR');
+const $=id=>document.getElementById(id);
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+$('two').innerHTML=P.map((x,pi)=>{
+ const pc=x.sale?Math.round((1-x.sale/x.o)*100)+'%':'00%';
+ const sp=x.sale?won(x.sale):'000,000';
+ const n=x.gal.length;
+ const inc=`<div class="inc"><h4><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>포함된 품목</h4><ul>${x.box.map(([a,b])=>`<li>${a}${b?`<small>${b}</small>`:''}</li>`).join('')}</ul><p class="no">USB-C 충전 케이블은 포함되지 않습니다.</p></div>`;
+ return `<div class="p">
+  <div class="gal"><span class="off">-${pc}</span><span class="cnt">1 / ${n}</span>
+   <div class="track" tabindex="0" role="region" aria-label="${x.ko} 사진 ${n}장, 좌우로 넘겨 보세요">${x.gal.map(([k,s],i)=>k==='fx'?`<figure class="fx"><img src="${s[0]}" alt="${x.ko} 변색 전 (실내)" decoding="async"><img class="fx-on" src="${s[1]}" alt="${x.ko} 변색 후 (햇빛 아래)" decoding="async"></figure>`:`<figure${k==='adv'?' class="kit"':''}>${k==='adv'?inc:''}<img src="${s}" alt="${x.ko} ${LBL[k]}" ${i?'loading="lazy"':''} decoding="async"></figure>`).join('')}</div>
+   <button type="button" class="nav prev" aria-label="이전 사진">‹</button><button type="button" class="nav next" aria-label="다음 사진">›</button>
+   <img class="fb" src="${x.img}" alt="${x.en}">
+   <div class="inc-out">${inc}</div>
+  </div>
+  <div class="thumbs">${x.gal.map(([k,s],i)=>`<button type="button" aria-label="${LBL[k]} 보기" aria-current="${i===0}"><img src="${k==='fx'?s[1]:s}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>
+  <div class="tx"><div class="en">${x.en}</div><h3>${x.ko}</h3><div class="clrs"><div class="clr"><b>판매 색상</b>${x.color}</div><div class="clr"><b class="r">소량 재고</b>선착순 판매</div>${x.trn?`<button type="button" class="trn" aria-label="Transitions® 변색 렌즈 설명"><i aria-hidden="true"></i>Transitions®<span class="tip" role="tooltip">주변 환경의 빛에 반응하여 자연스럽게 어두워지는 렌즈.</span></button>`:''}</div>
+   <div class="line"><span>판매가</span><s>${won(x.o)}원</s></div>
+   <div class="sale"><span class="pc">${pc}</span><strong>${sp}<small>원</small></strong><span class="lb">임직원가</span></div>
+   <div class="free">무료 배송</div>
+   <details class="spec"><summary><span>제품 상세<span class="see"> 보기</span><span class="sub">카메라 · 배터리 · 방수 등 주요 사양</span></span><span class="ic" aria-hidden="true"></span></summary>
+    <div class="body">
+     <p class="lead">${x.lead}</p>
+     <dl>${[['판매 색상',x.color],...x.spec].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+     <p class="src">Meta 공식 스토어 제품 정보 기준</p>
+    </div>
+   </details>
+  </div></div>`}).join('');
+
+/* 사진 넘기기: 스와이프, 화살표, 썸네일, 키보드 좌우 */
+document.querySelectorAll('.p').forEach(card=>{
+ const tr=card.querySelector('.track'),th=[...card.querySelectorAll('.thumbs button')],ct=card.querySelector('.cnt'),n=th.length;
+ const cur=()=>Math.round(tr.scrollLeft/(tr.clientWidth||1));
+ /* 버튼으로 넘길 때는 목표 사진에 도착할 때까지 중간 위치를 무시합니다 */
+ let idx=0,target=null,tm;
+ const mark=i=>{idx=i;ct.textContent=(i+1)+' / '+n;th.forEach((b,k)=>b.setAttribute('aria-current',k===i));card.classList.toggle('end',i===n-1)};
+ const go=i=>{i=(i+n)%n;const moving=target!==null;mark(i);target=i;clearTimeout(tm);tm=setTimeout(()=>{target=null;mark(cur())},2500);tr.scrollTo({left:i*tr.clientWidth,behavior:rm||moving?'auto':'smooth'})};
+ const sync=()=>{if(target!==null){if(cur()!==target)return;target=null;clearTimeout(tm)}mark(cur())};
+ tr.addEventListener('scroll',sync,{passive:true});
+ tr.addEventListener('scrollend',sync);
+ /* 손가락으로 직접 넘기면 버튼 이동을 취소합니다 */
+ tr.addEventListener('touchstart',()=>{target=null},{passive:true});
+ card.querySelector('.prev').addEventListener('click',()=>go(idx-1));
+ card.querySelector('.next').addEventListener('click',()=>go(idx+1));
+ th.forEach((b,k)=>b.addEventListener('click',()=>go(k)));
+ tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(idx+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(idx-1)}});
+ /* AVIF를 못 여는 오래된 기기에서는 기존 JPG 한 장으로 보여줍니다 */
+ tr.querySelector('img').addEventListener('error',()=>card.classList.add('noavif'));
+ /* PC 화면에서는 제품 상세를 항상 펼쳐 두고 접히지 않게 합니다 */
+ const d=card.querySelector('.spec');
+ d.addEventListener('toggle',()=>{if(wide.matches&&!d.open)d.open=true});
+});
+const wide=matchMedia('(min-width:768px)');
+const keepOpen=()=>document.querySelectorAll('.spec').forEach(d=>{d.open=wide.matches});
+keepOpen();
+wide.addEventListener('change',keepOpen);
+
+let tt;
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2600)}
+function step(n){[1,2,3].forEach(i=>{$('s'+i).className=i<n?'done':i===n?'on':''})}
+
+/* 신청 버튼 → 배송지 주소 찾기 창 → 주소가 채워진 신청서 열기 */
+let picked='',lastBtn=null,pcLoad=null;
+const openForm=url=>{step(3);window.open(url,'_blank','noopener');closeAddr()};
+const prefill=a=>FORM_VIEW+'?usp=pp_url&'+ADDR_ENTRY+'='+encodeURIComponent(a);
+function loadPostcode(){
+ if(window.kakao&&kakao.Postcode)return Promise.resolve();
+ if(pcLoad)return pcLoad;
+ pcLoad=new Promise((ok,no)=>{const s=document.createElement('script');s.src=POSTCODE_JS;s.onload=ok;s.onerror=no;document.head.appendChild(s);setTimeout(no,8000)});
+ pcLoad.catch(()=>{pcLoad=null});
+ return pcLoad;
+}
+function search(){
+ $('picked').hidden=true;$('pcode').hidden=false;$('openForm').disabled=true;picked='';
+ $('pcode').innerHTML='';
+ loadPostcode().then(()=>{
+  const PC=(window.kakao&&kakao.Postcode)||(window.daum&&daum.Postcode);
+  new PC({width:'100%',height:'100%',oncomplete:d=>{
+   const base=d.userSelectedType==='J'?d.jibunAddress:d.roadAddress;
+   const extra=d.buildingName&&d.userSelectedType!=='J'?' ('+d.buildingName+')':'';
+   picked='('+d.zonecode+') '+base+extra;
+   $('zip').textContent=d.zonecode;$('road').textContent=base+extra;
+   $('pcode').hidden=true;$('picked').hidden=false;$('openForm').disabled=false;
+   setTimeout(()=>$('detail').focus(),50);
+  }}).embed($('pcode'),{autoClose:false});
+ }).catch(()=>{
+  $('pcode').innerHTML='<p class="err">주소 검색을 불러오지 못했어요. 아래 "주소 검색 없이 신청서 열기"를 눌러 신청서에 직접 입력해 주세요.</p>';
+ });
+}
+function openAddr(btn){lastBtn=btn;$('addr').hidden=false;document.body.classList.add('modal');$('detail').value='';search();setTimeout(()=>$('addrX').focus(),30)}
+function closeAddr(){$('addr').hidden=true;document.body.classList.remove('modal');if(lastBtn)lastBtn.focus()}
+document.querySelectorAll('a.go').forEach(a=>{
+ a.href=FORM_URL||'#';
+ a.addEventListener('click',e=>{
+  if(!FORM_URL){e.preventDefault();toast('테스트 단계: 구글 폼 링크를 넣으면 여기서 신청서가 열려요');return}
+  /* 파일로 직접 연 경우(file://)에는 카카오 주소 검색 결과가 전달되지 않아 바로 신청서를 엽니다. */
+  if(!/^https?:$/.test(location.protocol)){step(3);return}
+  e.preventDefault();openAddr(a);
+ });
+});
+$('openForm').addEventListener('click',()=>{const det=$('detail').value.trim();openForm(prefill(picked+(det?' '+det:'')))});
+$('skip').addEventListener('click',()=>openForm(FORM_URL));
+$('reSearch').addEventListener('click',search);
+$('addrX').addEventListener('click',closeAddr);
+$('addr').addEventListener('click',e=>{if(e.target===$('addr'))closeAddr()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('addr').hidden)closeAddr()});
+$('detail').addEventListener('keydown',e=>{if(e.key==='Enter'&&!$('openForm').disabled)$('openForm').click()});
+/* 휴대폰 하단 신청 버튼: 제품을 보는 동안 나타나고, 원래 신청 버튼이 보이면 숨김 */
+if('IntersectionObserver' in window){
+ let seeProds=false,seeApply=false;
+ const dock=$('dock');
+ const upd=()=>{const on=seeProds&&!seeApply&&!document.body.classList.contains('locked');dock.classList.toggle('show',on);document.body.classList.toggle('docked',on)};
+ new IntersectionObserver(es=>{es.forEach(en=>{if(en.target.id==='prods')seeProds=en.isIntersecting;else seeApply=en.isIntersecting});upd()}).observe($('prods'));
+ const io2=new IntersectionObserver(es=>{es.forEach(en=>{seeApply=en.isIntersecting});upd()});
+ io2.observe(document.querySelector('.apply'));
+}
+
+function unlock(){document.body.classList.remove('locked');$('hero').classList.add('in');step(2);try{sessionStorage.setItem('om-in','1')}catch(e){}}
+/* 한글 자판 상태로 입력해도 영문 키로 바꿔서 확인합니다 (예: ㅆㄷㄴㅆ2026 → TEST2026) */
+const JAMO={'ㄱ':'r','ㄲ':'R','ㄳ':'rt','ㄴ':'s','ㄵ':'sw','ㄶ':'sg','ㄷ':'e','ㄸ':'E','ㄹ':'f','ㄺ':'fr','ㄻ':'fa','ㄼ':'fq','ㄽ':'ft','ㄾ':'fx','ㄿ':'fv','ㅀ':'fg','ㅁ':'a','ㅂ':'q','ㅃ':'Q','ㅄ':'qt','ㅅ':'t','ㅆ':'T','ㅇ':'d','ㅈ':'w','ㅉ':'W','ㅊ':'c','ㅋ':'z','ㅌ':'x','ㅍ':'v','ㅎ':'g','ㅏ':'k','ㅐ':'o','ㅑ':'i','ㅒ':'O','ㅓ':'j','ㅔ':'p','ㅕ':'u','ㅖ':'P','ㅗ':'h','ㅘ':'hk','ㅙ':'ho','ㅚ':'hl','ㅛ':'y','ㅜ':'n','ㅝ':'nj','ㅞ':'np','ㅟ':'nl','ㅠ':'b','ㅡ':'m','ㅢ':'ml','ㅣ':'l'};
+const CHO=['r','R','s','e','E','f','a','q','Q','t','T','d','w','W','c','z','x','v','g'];
+const JUNG=['k','o','i','O','j','p','u','P','h','hk','ho','hl','y','n','nj','np','nl','b','m','ml','l'];
+const JONG=['','r','R','rt','s','sw','sg','e','f','fr','fa','fq','ft','fx','fv','fg','a','q','qt','t','T','d','w','c','z','x','v','g'];
+function toKeys(s){return [...s].map(ch=>{const c=ch.charCodeAt(0)-0xAC00;if(c>=0&&c<11172)return CHO[Math.floor(c/588)]+JUNG[Math.floor(c%588/28)]+JONG[c%28];return JAMO[ch]||ch}).join('')}
+const norm=s=>toKeys(s).replace(/[\s-]/g,'').toUpperCase();
+$('gate').addEventListener('submit',e=>{
+ e.preventDefault();
+ const raw=$('code').value;
+ const v=norm(raw);
+ if(!v){$('msg').textContent='입장코드를 입력해 주세요.';return}
+ if(v!==CODE){$('msg').textContent=/[ㄱ-ㅣ가-힣]/.test(raw)?'입장코드가 맞지 않아요. 한/영 키를 눌러 영문으로 입력해 보세요.':'입장코드가 맞지 않아요. 다시 확인해 주세요.';return}
+ $('msg').textContent='';unlock();
+ setTimeout(()=>$('prods').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}),300);
+});
+$('lock').addEventListener('click',()=>{document.body.classList.add('locked');$('hero').classList.remove('in');$('code').value='';step(1);try{sessionStorage.removeItem('om-in')}catch(e){}});
+
+if(norm(decodeURIComponent(location.hash.slice(1)))===CODE)unlock();
+else try{if(sessionStorage.getItem('om-in')==='1')unlock()}catch(e){}
+}
+</script>
+</body>
+</html>

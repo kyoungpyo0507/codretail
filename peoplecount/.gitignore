@@ -1,0 +1,7 @@
+# 카메라 로그인 정보 (절대 커밋 금지)
+pc_config.json
+google_apps_script.gs
+backup/
+run_log.txt
+last_run.txt
+__pycache__/

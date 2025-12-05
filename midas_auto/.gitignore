@@ -1,0 +1,9 @@
+# 슬랙 토큰 (절대 공유·커밋 금지)
+slack_config.json
+# 엑셀 백업, 실행 기록
+backup/
+run_log.txt
+__pycache__/
+gsheet_config.json
+google_apps_script.gs
+last_run.txt
